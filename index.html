@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jogo de Cartas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="game-container">
+<h1>Jogo de Cartas</h1>
+<div class="placar">
+<span id="placar-jogador">Jogador: 0</span>
+<span id="placar-maquina">Máquina: 0</span>
+</div>
+<div class="botoes">
+<button id="btn-jogar">Jogar</button>
+<button id="btn-pausar" disabled>Pausar</button>
+<button id="btn-proxima-rodada" disabled>Próxima Rodada</button>
+</div>
+<div id="resultado" class="resultado">Clique em Jogar para começar</div>
+<div class="cartas">
+<div id="carta-jogador" class="carta verso"></div>
+<div id="carta-maquina" class="carta verso"></div>
+</div>
+<div id="pause-overlay" class="overlay hidden">Jogo Pausado</div>
+<audio id="sound-win" src="win.mp3"></audio>
+<audio id="sound-lose" src="lose.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
